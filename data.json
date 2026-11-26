@@ -1,0 +1,243 @@
+{
+  "version": 1,
+  "canteenName": "College Canteen",
+  "nextToken": 7,
+  "menu": [
+    {
+      "id": "samosa",
+      "name": "Samosa",
+      "price": 15,
+      "emoji": "🥟"
+    },
+    {
+      "id": "vada-pav",
+      "name": "Vada Pav",
+      "price": 20,
+      "emoji": "🍔"
+    },
+    {
+      "id": "veg-puff",
+      "name": "Veg Puff",
+      "price": 20,
+      "emoji": "🥐"
+    },
+    {
+      "id": "sandwich",
+      "name": "Veg Sandwich",
+      "price": 35,
+      "emoji": "🥪"
+    },
+    {
+      "id": "maggi",
+      "name": "Masala Maggi",
+      "price": 30,
+      "emoji": "🍜"
+    },
+    {
+      "id": "fries",
+      "name": "French Fries",
+      "price": 40,
+      "emoji": "🍟"
+    },
+    {
+      "id": "paneer-roll",
+      "name": "Paneer Roll",
+      "price": 55,
+      "emoji": "🌯"
+    },
+    {
+      "id": "biryani",
+      "name": "Veg Biryani",
+      "price": 65,
+      "emoji": "🍛"
+    },
+    {
+      "id": "chai",
+      "name": "Masala Chai",
+      "price": 12,
+      "emoji": "🍵"
+    },
+    {
+      "id": "coffee",
+      "name": "Filter Coffee",
+      "price": 18,
+      "emoji": "☕"
+    },
+    {
+      "id": "cold-coffee",
+      "name": "Cold Coffee",
+      "price": 45,
+      "emoji": "🧋"
+    },
+    {
+      "id": "soft-drink",
+      "name": "Soft Drink",
+      "price": 20,
+      "emoji": "🥤"
+    },
+    {
+      "id": "itm-03a329a3",
+      "name": "Chole Bhature",
+      "price": 60,
+      "emoji": "🍽"
+    }
+  ],
+  "orders": [
+    {
+      "id": "e65145a5-0054-4dfa-8077-6e081aee6668",
+      "token": 1,
+      "customer": "Riya",
+      "note": "",
+      "items": [
+        {
+          "id": "itm-03a329a3",
+          "name": "Chole Bhature",
+          "price": 60,
+          "qty": 2
+        }
+      ],
+      "total": 120,
+      "status": "collected",
+      "createdAt": 1795708011147,
+      "acceptedAt": 1795708011147,
+      "readyAt": 1795708022779,
+      "collectedAt": 1795708041466,
+      "cancelledAt": null
+    },
+    {
+      "id": "242fbd5d-9416-4528-b443-9ff48d0da90e",
+      "token": 2,
+      "customer": "",
+      "note": "",
+      "items": [
+        {
+          "id": "paneer-roll",
+          "name": "Paneer Roll",
+          "price": 55,
+          "qty": 1
+        },
+        {
+          "id": "itm-03a329a3",
+          "name": "Chole Bhature",
+          "price": 60,
+          "qty": 1
+        }
+      ],
+      "total": 115,
+      "status": "collected",
+      "createdAt": 1795708103791,
+      "acceptedAt": 1795708103791,
+      "readyAt": 1795708144701,
+      "collectedAt": 1795708161390,
+      "cancelledAt": null
+    },
+    {
+      "id": "0a9c6f05-efad-4b90-901f-7c97ae5e22b3",
+      "token": 3,
+      "customer": "",
+      "note": "",
+      "items": [
+        {
+          "id": "paneer-roll",
+          "name": "Paneer Roll",
+          "price": 55,
+          "qty": 1
+        },
+        {
+          "id": "cold-coffee",
+          "name": "Cold Coffee",
+          "price": 45,
+          "qty": 1
+        }
+      ],
+      "total": 100,
+      "status": "collected",
+      "createdAt": 1795708367624,
+      "acceptedAt": 1795708367624,
+      "readyAt": 1795708388444,
+      "collectedAt": 1795708487047,
+      "cancelledAt": null
+    },
+    {
+      "id": "d94fb85d-987d-4c60-9696-85c9b82835f8",
+      "token": 4,
+      "customer": "krish",
+      "note": "",
+      "items": [
+        {
+          "id": "soft-drink",
+          "name": "Soft Drink",
+          "price": 20,
+          "qty": 1
+        },
+        {
+          "id": "samosa",
+          "name": "Samosa",
+          "price": 15,
+          "qty": 2
+        }
+      ],
+      "total": 50,
+      "status": "collected",
+      "createdAt": 1795708504966,
+      "acceptedAt": 1795708504966,
+      "readyAt": 1795708560518,
+      "collectedAt": 1795708576650,
+      "cancelledAt": null
+    },
+    {
+      "id": "364e4222-cb3c-4076-ab66-5df51c096a73",
+      "token": 5,
+      "customer": "krish",
+      "note": "",
+      "items": [
+        {
+          "id": "chai",
+          "name": "Masala Chai",
+          "price": 12,
+          "qty": 1
+        },
+        {
+          "id": "samosa",
+          "name": "Samosa",
+          "price": 15,
+          "qty": 2
+        }
+      ],
+      "total": 42,
+      "status": "collected",
+      "createdAt": 1795708674635,
+      "acceptedAt": 1795708674635,
+      "readyAt": 1795708741314,
+      "collectedAt": 1795708744669,
+      "cancelledAt": null
+    },
+    {
+      "id": "9887d292-c323-4158-8548-fb87fe9f1726",
+      "token": 6,
+      "customer": "",
+      "note": "",
+      "items": [
+        {
+          "id": "cold-coffee",
+          "name": "Cold Coffee",
+          "price": 45,
+          "qty": 1
+        },
+        {
+          "id": "sandwich",
+          "name": "Veg Sandwich",
+          "price": 35,
+          "qty": 1
+        }
+      ],
+      "total": 80,
+      "status": "collected",
+      "createdAt": 1795708707887,
+      "acceptedAt": 1795708707887,
+      "readyAt": 1795708719347,
+      "collectedAt": 1795708737870,
+      "cancelledAt": null
+    }
+  ]
+}

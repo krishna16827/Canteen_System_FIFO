@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Order pickup · College Canteen</title>
+  <meta name="theme-color" content="#070b16">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body class="display-body">
+
+  <header class="display-top">
+    <div class="brand">
+      <div class="logo" aria-hidden="true">🍽</div>
+      <div class="brand-text">
+        <h1 id="canteen-name">College Canteen</h1>
+        <p class="sub">Order pickup</p>
+      </div>
+    </div>
+
+    <div class="display-top-right">
+      <span class="clock" id="clock">--:--</span>
+      <button class="icon-btn" id="sound-btn" type="button" title="Toggle sound">🔔</button>
+      <button class="icon-btn" id="fullscreen-btn" type="button" title="Fullscreen">⛶</button>
+    </div>
+  </header>
+
+  <main class="display-main">
+
+    <section class="now-card" id="now-card" aria-live="polite">
+      <p class="eyebrow">Now ready</p>
+      <div class="now-number" id="now-number">—</div>
+      <p class="now-name" id="now-name"></p>
+      <p class="now-hint" id="now-hint">No orders ready right now — please wait</p>
+      <div class="now-foot">
+        <span id="served-count">0 served today</span>
+        <span class="now-rule">First in, first out</span>
+      </div>
+    </section>
+
+    <aside class="side">
+      <section class="queue-card">
+        <div class="queue-head">
+          <h2>Up next</h2>
+          <span class="badge badge-green" id="queue-count">0</span>
+        </div>
+        <ol class="ready-list" id="ready-list"></ol>
+        <p class="queue-empty" id="queue-empty">No other orders waiting.</p>
+      </section>
+
+      <section class="prep-card">
+        <div class="queue-head">
+          <h2>Preparing</h2>
+          <span class="badge" id="prep-count">0</span>
+        </div>
+        <div class="prep-list" id="prep-list"></div>
+        <p class="queue-empty" id="prep-empty">Kitchen is free.</p>
+      </section>
+    </aside>
+
+  </main>
+
+  <footer class="display-foot">
+    <span class="foot-note">Collect your order when your number appears above</span>
+    <span class="conn" id="conn">Connecting…</span>
+  </footer>
+
+  <script src="/display.js"></script>
+</body>
+</html>

@@ -1,0 +1,21 @@
+{
+  "name": "college-canteen-queue",
+  "version": "1.0.0",
+  "private": true,
+  "description": "College canteen order counter with a live FIFO token display",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "canteen",
+    "queue",
+    "order",
+    "display"
+  ],
+  "license": "MIT"
+}

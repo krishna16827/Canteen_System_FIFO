@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kitchen · College Canteen</title>
+  <meta name="theme-color" content="#070b16">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body class="kitchen-body">
+
+  <header class="kitchen-top">
+    <div class="brand">
+      <div class="logo" aria-hidden="true">🍳</div>
+      <div class="brand-text">
+        <h1 id="canteen-name">College Canteen</h1>
+        <p class="sub">Kitchen · preparation screen</p>
+      </div>
+    </div>
+
+    <div class="topbar-right">
+      <span class="live-pill" id="live-pill" title="Live connection">
+        <span class="dot"></span>
+        <span id="live-text">Live</span>
+      </span>
+      <span class="clock" id="clock">--:--</span>
+      <button class="icon-btn" id="sound-btn" type="button" title="Toggle sound">🔔</button>
+      <button class="icon-btn" id="fullscreen-btn" type="button" title="Fullscreen">⛶</button>
+      <a class="btn btn-ghost" href="/" target="_blank" rel="noopener">🖥 Counter</a>
+    </div>
+  </header>
+
+  <main class="kitchen-main">
+
+    <section class="kitchen-queue" aria-label="Orders being prepared">
+      <div class="kitchen-queue-head">
+        <h2>Preparing</h2>
+        <span class="badge" id="prep-count">0</span>
+        <span class="spacer"></span>
+        <span class="sub">Oldest order first</span>
+      </div>
+
+      <div class="kitchen-grid" id="kitchen-grid"></div>
+
+      <div class="kitchen-empty" id="kitchen-empty" hidden>
+        <span class="big" aria-hidden="true">🧑‍🍳</span>
+        All caught up — no orders in the kitchen.
+      </div>
+    </section>
+
+    <aside class="kitchen-ready" aria-label="Orders ready for pickup">
+      <div class="queue-head">
+        <h2>Ready for pickup</h2>
+        <span class="badge badge-green" id="ready-count">0</span>
+      </div>
+      <div class="kitchen-ready-list" id="kitchen-ready-list"></div>
+      <p class="queue-empty" id="kitchen-ready-empty">Nothing waiting.</p>
+    </aside>
+
+  </main>
+
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="/kitchen.js"></script>
+</body>
+</html>

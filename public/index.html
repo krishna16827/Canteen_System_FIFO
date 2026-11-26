@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Counter · College Canteen</title>
+  <meta name="theme-color" content="#070b16">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body class="staff-body">
+
+  <header class="topbar">
+    <div class="brand">
+      <div class="logo" aria-hidden="true">🍽</div>
+      <div class="brand-text">
+        <h1>College Canteen</h1>
+        <p class="sub">Counter · order desk</p>
+      </div>
+    </div>
+
+    <div class="topbar-right">
+      <span class="live-pill" id="live-pill" title="Live connection">
+        <span class="dot"></span>
+        <span id="live-text">Live</span>
+      </span>
+      <span class="clock" id="clock">--:--</span>
+      <a class="btn btn-ghost" href="/display" target="_blank" rel="noopener">📺 Display</a>
+      <a class="btn btn-ghost" href="/kitchen" target="_blank" rel="noopener">🍳 Kitchen</a>
+      <button class="btn btn-ghost" id="menu-btn" type="button">🗒 Menu</button>
+      <button class="btn btn-ghost" id="reset-btn" type="button">🌅 New day</button>
+    </div>
+  </header>
+
+  <main class="staff-main">
+
+    <section class="panel order-panel" aria-labelledby="new-order-title">
+      <div class="panel-head">
+        <h2 id="new-order-title">New order</h2>
+        <span class="hint">Tap items to add</span>
+      </div>
+
+      <div class="menu-grid" id="menu-grid"></div>
+
+      <form id="order-form" class="order-form" novalidate>
+        <label class="field">
+          <span>Customer name <em>(optional)</em></span>
+          <input id="customer-input" type="text" maxlength="40" placeholder="e.g. Aditi" autocomplete="off">
+        </label>
+
+        <div class="cart" id="cart"></div>
+        <p class="cart-empty" id="cart-empty">No items yet — tap a menu item above.</p>
+
+        <div class="total-row">
+          <span>Total</span>
+          <strong id="total">₹0</strong>
+        </div>
+
+        <button class="btn btn-primary btn-lg" id="accept-btn" type="submit" disabled>
+          Accept order
+        </button>
+      </form>
+    </section>
+
+    <section class="board" id="board" aria-label="Order board">
+
+      <div class="board-col" data-status="preparing">
+        <div class="col-head">
+          <h2>Preparing</h2>
+          <span class="badge" data-count="preparing">0</span>
+        </div>
+        <p class="col-sub">Token shown on the display</p>
+        <div class="cards" data-cards="preparing"></div>
+      </div>
+
+      <div class="board-col" data-status="ready">
+        <div class="col-head">
+          <h2>Ready</h2>
+          <span class="badge badge-green" data-count="ready">0</span>
+        </div>
+        <p class="col-sub">Called first in, first out</p>
+        <div class="cards" data-cards="ready"></div>
+      </div>
+
+    </section>
+  </main>
+
+  <!-- Big token card shown right after accepting an order -->
+  <div class="overlay" id="token-overlay" hidden>
+    <div class="token-modal" role="dialog" aria-modal="true" aria-labelledby="token-title">
+      <p class="eyebrow" id="token-title">Order accepted</p>
+      <div class="token-big" id="token-big">—</div>
+      <p class="token-label">Show this number to the customer</p>
+      <p class="token-customer" id="token-customer"></p>
+      <div class="token-progress"><span id="token-progress"></span></div>
+      <button class="btn btn-primary" id="token-done" type="button">Done</button>
+    </div>
+  </div>
+
+  <!-- Menu management -->
+  <dialog class="dialog" id="menu-dialog">
+    <form method="dialog" class="dialog-head">
+      <h2>Menu items</h2>
+      <button class="icon-btn" value="close" aria-label="Close menu">✕</button>
+    </form>
+
+    <div class="menu-manage" id="menu-manage"></div>
+
+    <form class="add-item" id="add-item-form">
+      <input id="new-item-name" type="text" maxlength="40" placeholder="Item name" required>
+      <input id="new-item-price" type="number" min="0" step="1" placeholder="₹ Price" required>
+      <button class="btn btn-primary" type="submit">Add</button>
+    </form>
+    <p class="dialog-hint">Removing an item does not affect orders already placed.</p>
+  </dialog>
+
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="/staff.js"></script>
+</body>
+</html>
